@@ -1,7 +1,7 @@
 {
   "name": "the-last-menu",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "homepage": "/demo/the-last-menu",
   "scripts": {
