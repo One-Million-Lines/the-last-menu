@@ -56,7 +56,7 @@ themes/               exported CSS theme files
 ```bash
 git clone <repo-url>
 cd the-last-menu
-npm install
+npm ci --include=dev
 npm run dev
 ```
 
